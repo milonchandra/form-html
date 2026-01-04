@@ -1,0 +1,17 @@
+header{
+    text-align: center;
+}
+nav li{
+    list-style: none;
+    display: inline;
+    margin: 10px;
+}
+nav li:hover{
+    background-color: aqua;
+}
+nav li{
+    text-decoration: none;
+}
+footer{
+    text-align: center;
+}
